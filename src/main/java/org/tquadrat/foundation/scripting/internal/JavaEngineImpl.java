@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- *  Copyright © 2002-2023 by Thomas Thrien.
+ *  Copyright © 2002-2026 by Thomas Thrien.
  *  All Rights Reserved.
  * ============================================================================
  *  Licensed to the public under the agreements of the GNU Lesser General Public
@@ -48,16 +48,17 @@ import org.tquadrat.foundation.scripting.java.JavaEngine;
 import org.tquadrat.foundation.scripting.spi.ScriptEngineBase;
 
 /**
- *  This is the script engine for the Java programming language.
+ *  <p>{@summary This is the script engine for the Java programming
+ *  language.}</p>
  *
  *  @author A. Sundararajan
  *  @modified    Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: JavaEngineImpl.java 1258 2026-06-04 18:33:06Z tquadrat $
+ *  @version $Id: JavaEngineImpl.java 1311 2026-11-29 19:38:15Z tquadrat $
  *  @since 0.0.5
  *
  *  @UMLGraph.link
  */
-@ClassVersion( sourceVersion = "$Id: JavaEngineImpl.java 1258 2026-06-04 18:33:06Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: JavaEngineImpl.java 1311 2026-11-29 19:38:15Z tquadrat $" )
 @API( status = STABLE, since = "0.0.5" )
 public final class JavaEngineImpl extends ScriptEngineBase implements JavaEngine
 {
@@ -65,25 +66,25 @@ public final class JavaEngineImpl extends ScriptEngineBase implements JavaEngine
     ====** Inner Classes **====================================================
         \*---------------*/
     /**
-     *  An implementation of
+     *  <p>{@summary An implementation of
      *  {@link CompiledScript}
-     *  for the Java engine.
+     *  for the Java engine.}</p>
      *
      *  @author A. Sundararajan
      *  @modified    Thomas Thrien - thomas.thrien@tquadrat.org
-     *  @version $Id: JavaEngineImpl.java 1258 2026-06-04 18:33:06Z tquadrat $
+     *  @version $Id: JavaEngineImpl.java 1311 2026-11-29 19:38:15Z tquadrat $
      *  @since 0.0.5
      *
      *  @UMLGraph.link
      */
-    @ClassVersion( sourceVersion = "$Id: JavaEngineImpl.java 1258 2026-06-04 18:33:06Z tquadrat $" )
+    @ClassVersion( sourceVersion = "$Id: JavaEngineImpl.java 1311 2026-11-29 19:38:15Z tquadrat $" )
     public final class JavaCompiledScriptImpl extends JavaCompiledScript
     {
             /*--------------*\
         ====** Constructors **=================================================
             \*--------------*/
         /**
-         *  Creates a new {@code JavaCompiledScriptImpl} instance.
+         *  <p>{@summary {@constructor}}</p>
          *
          *  @param  scriptClass The class that is represented by this compiled
          *      script.
@@ -124,7 +125,7 @@ public final class JavaEngineImpl extends ScriptEngineBase implements JavaEngine
     ====** Attributes **=======================================================
         \*------------*/
     /**
-     *  The Java compiler that is used by this engine.
+     *  <p>{@summary The Java compiler that is used by this engine.}</p>
      */
     @SuppressWarnings( "UseOfConcreteClass" )
     private final JavaCompiler m_Compiler;
@@ -133,7 +134,7 @@ public final class JavaEngineImpl extends ScriptEngineBase implements JavaEngine
     ====** Constructors **=====================================================
         \*--------------*/
     /**
-     *  Creates a new {@code JavaEngineImpl} instance.
+     *  <p>{@summary {@constructor}}</p>
      *
      *  @param factory  The reference to the script engine factory that was
      *      used to create this engine.
@@ -145,7 +146,7 @@ public final class JavaEngineImpl extends ScriptEngineBase implements JavaEngine
     }   //  JavaEngineImpl()
 
     /**
-     *  Creates a new {@code JavaEngineImpl} instance.
+     *  <p>{@summary {@constructor}}</p>
      */
     public JavaEngineImpl()
     {
@@ -218,7 +219,8 @@ public final class JavaEngineImpl extends ScriptEngineBase implements JavaEngine
     }   //  eval()
 
     /**
-     *  Executes the code defined in the Java class that makes up this script.
+     *  <p>{@summary Executes the code defined in the Java class that makes up
+     *  this script.}</p>
      *
      *  @param  scriptClass The script class; may be {@null}.
      *  @param  context The script context.
@@ -281,8 +283,9 @@ public final class JavaEngineImpl extends ScriptEngineBase implements JavaEngine
     }   //  evalClass()
 
     /**
-     *  Looks up the main class from the given list of classes. The main class
-     *  is that one that has a method {@code main(String[])}.
+     *  <p>{@summary Looks up the main class from the given list of classes.
+     *  The main class is that one that has a method
+     *  {@code main(String[])}.}</p>
      *
      *  @param  classes The candidates.
      *  @return The main class, or {@null} if none could be found.
@@ -325,7 +328,8 @@ public final class JavaEngineImpl extends ScriptEngineBase implements JavaEngine
     }   //  findMainClass()
 
     /**
-     *  Looks up the method {@code main(String[])} from the script class.
+     *  <p>{@summary Looks up the method {@code main(String[])} from the script
+     *  class.}</p>
      *
      *  @param  clazz   The class to search.
      *  @return The {@code main()} method, or {@null} if the class
@@ -344,15 +348,15 @@ public final class JavaEngineImpl extends ScriptEngineBase implements JavaEngine
                 retValue = method;
             }
         }
-        catch( final NoSuchMethodException ignored ) { /* The exception will be ignored deliberately */ }
+        catch( final NoSuchMethodException _ ) { /* The exception is deliberately ignored */ }
 
         //---* Done *----------------------------------------------------------
         return retValue;
     }   //  findMainMethod()
 
     /**
-     *  Looks up the method {@code setScriptContext(ScriptContext)} from the
-     *  script call.
+     *  <p>{@summary Looks up the method
+     *  {@code setScriptContext(ScriptContext)} from the script call.}</p>
      *
      *  @param  clazz   The class to search.
      *  @return The {@code setScriptContext()} method, or {@null} if
@@ -378,7 +382,7 @@ public final class JavaEngineImpl extends ScriptEngineBase implements JavaEngine
     }   //  findSetScriptContextMethod()
 
     /**
-     *  Retrieves the script arguments from the context.
+     *  <p>{@summary Retrieves the script arguments from the context.}</p>
      *
      *  @param  context The script context
      *  @return The command line arguments; if no arguments were defined in the
@@ -399,9 +403,10 @@ public final class JavaEngineImpl extends ScriptEngineBase implements JavaEngine
     }   //  getArguments()
 
     /**
-     *  Retrieves the classpath. First the method will look into the provided
-     *  context, and, if no classpath is given there, it will look at the
-     *  system property with the name {@code com.sun.script.java.classpath}.
+     *  <p>{@summary Retrieves the classpath.} First the method will look into
+     *  the provided context, and, if no classpath is given there, it will look
+     *  at the system property with the name
+     *  {@code com.sun.script.java.classpath}.</p>
      *
      *  @param  context The script context.
      *  @return The classpath, or {@null} if no classpath could be
@@ -449,8 +454,8 @@ public final class JavaEngineImpl extends ScriptEngineBase implements JavaEngine
     }   //  getFactory()
 
     /**
-     *  Retrieves the filename of the script from the context; if none is given
-     *  there, the method will return {@code $unnamed.java}.
+     *  <p>{@summary Retrieves the filename of the script from the context; if
+     *  none is given there, the method will return {@code $unnamed.java}.}</p>
      *
      *  @param  context The script context.
      *  @return The filename of the script.
@@ -469,8 +474,8 @@ public final class JavaEngineImpl extends ScriptEngineBase implements JavaEngine
     }   //  getFileName()
 
     /**
-     *  Retrieves the name of the main class, either from the provided context
-     *  or from the system properties.
+     *  <p>{@summary Retrieves the name of the main class, either from the
+     *  provided context or from the system properties.}</p>
      *
      *  @param  context The script context.
      *  @return The name of the main class, or {@null} if it could
@@ -492,9 +497,9 @@ public final class JavaEngineImpl extends ScriptEngineBase implements JavaEngine
     }   //  getMainClassName()
 
     /**
-     *  Retrieves the parent
+     *  <p>{@summary Retrieves the parent
      *  {@link ClassLoader}
-     *  from the provided context.
+     *  from the provided context.}</p>
      *
      *  @param  context The script context.
      *  @return The parent classloader for the script, or {@null} if
@@ -518,8 +523,8 @@ public final class JavaEngineImpl extends ScriptEngineBase implements JavaEngine
     }   //  getParentLoader()
 
     /**
-     *  Retrieves the sourcepath either from the context or from the system
-     *  properties.
+     *  <p>{@summary Retrieves the sourcepath either from the context or from
+     *  the system properties.}</p>
      *
      *  @param  context The script context.
      *  @return The sourcepath or {@null} if none is defined.
@@ -540,8 +545,8 @@ public final class JavaEngineImpl extends ScriptEngineBase implements JavaEngine
     }   //  getSourcePath()
 
     /**
-     *  Parses and translates the provided script (a Java source in this case)
-     *  and returns the resulting class.
+     *  <p>{@summary Parses and translates the provided script (a Java source
+     *  in this case) and returns the resulting class.}</p>
      *
      *  @param  script  The script source.
      *  @param  scriptContext   The script context.
@@ -563,7 +568,7 @@ public final class JavaEngineImpl extends ScriptEngineBase implements JavaEngine
         }
 
         /*
-         * Create a ClassLoader to load classes from MemoryJavaFileManager.
+         *  Creates a ClassLoader to load classes from MemoryJavaFileManager.
          */
         Class<?> retValue;
         try( final var loader = new MemoryClassLoader( classBytes, classPath, getParentLoader( scriptContext ) ) )

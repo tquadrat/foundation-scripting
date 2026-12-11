@@ -25,7 +25,7 @@ loadScripts(document, 'script');</script>
 <noscript>
 <div>JavaScript is disabled on your browser.</div>
 </noscript>
-<header role="banner"><div style="overflow:auto;"><img src="../../../../../../resources/tquadrat_logo.jpg" alt="tquadrat.org"style="float:right;"><div style="font-family:sans-serif;font-size:40px;font-weight:bold;padding-left:30px;"><p>tquadrat's <i>Foundation</i> Library<br>org.tquadrat.foundation.scripting 0.25.16 API</p></div>      <p>Build: 2026-11-24T01:11:21.302968564Z[UTC]</p>      </div>
+<header role="banner"><div style="overflow:auto;"><img src="../../../../../../resources/tquadrat_logo.jpg" alt="tquadrat.org"style="float:right;"><div style="font-family:sans-serif;font-size:40px;font-weight:bold;padding-left:30px;"><p>tquadrat's <i>Foundation</i> Library<br>org.tquadrat.foundation.scripting 0.25.16 API</p></div>      <p>Build: 2026-12-11T19:44:33.483850004Z[UTC]</p>      </div>
 <nav role="navigation">
 <!-- ========= START OF TOP NAVBAR ======= -->
 <div class="top-nav" id="navbar-top">
@@ -90,21 +90,22 @@ loadScripts(document, 'script');</script>
 </dl>
 <hr>
 <div class="horizontal-scroll">
-<div class="type-signature"><span class="annotations"><a href="https://tquadrat.github.io/foundation-base/javadoc/org.tquadrat.foundation.base/org/tquadrat/foundation/annotation/ClassVersion.html" title="class or interface in org.tquadrat.foundation.annotation" class="external-link">@ClassVersion</a>(<a href="https://tquadrat.github.io/foundation-base/javadoc/org.tquadrat.foundation.base/org/tquadrat/foundation/annotation/ClassVersion.html#sourceVersion()" title="class or interface in org.tquadrat.foundation.annotation" class="external-link">sourceVersion</a>="$Id: JavaEngine.java 878 2021-02-20 19:56:13Z tquadrat $")
+<div class="type-signature"><span class="annotations"><a href="https://tquadrat.github.io/foundation-base/javadoc/org.tquadrat.foundation.base/org/tquadrat/foundation/annotation/ClassVersion.html" title="class or interface in org.tquadrat.foundation.annotation" class="external-link">@ClassVersion</a>(<a href="https://tquadrat.github.io/foundation-base/javadoc/org.tquadrat.foundation.base/org/tquadrat/foundation/annotation/ClassVersion.html#sourceVersion()" title="class or interface in org.tquadrat.foundation.annotation" class="external-link">sourceVersion</a>="$Id: JavaEngine.java 1311 2026-11-29 19:38:15Z tquadrat $")
 <a href="https://apiguardian-team.github.io/apiguardian/docs/current/api/org/apiguardian/api/API.html" title="class or interface in org.apiguardian.api" class="external-link">@API</a>(<a href="https://apiguardian-team.github.io/apiguardian/docs/current/api/org/apiguardian/api/API.html#status()" title="class or interface in org.apiguardian.api" class="external-link">status</a>=<a href="https://apiguardian-team.github.io/apiguardian/docs/current/api/org/apiguardian/api/API.Status.html#STABLE" title="class or interface in org.apiguardian.api" class="external-link">STABLE</a>,
      <a href="https://apiguardian-team.github.io/apiguardian/docs/current/api/org/apiguardian/api/API.html#since()" title="class or interface in org.apiguardian.api" class="external-link">since</a>="0.1.0")
-</span><span class="modifiers">public sealed interface </span><span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/java/JavaEngine.html#line-38">JavaEngine</a></span><span class="extends-implements">
+</span><span class="modifiers">public sealed interface </span><span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/java/JavaEngine.html#line-39">JavaEngine</a></span><span class="extends-implements">
 extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.scripting/javax/script/ScriptEngine.html" title="class or interface in javax.script" class="external-link">ScriptEngine</a>, <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.scripting/javax/script/Compilable.html" title="class or interface in javax.script" class="external-link">Compilable</a></span>
 <span class="permits">permits <a href="../internal/JavaEngineImpl.html" title="class in org.tquadrat.foundation.scripting.internal">JavaEngineImpl</a></span></div>
-<div class="block">This is the script engine for the Java programming language.</div>
+<div class="block"><p>This is the script engine for the Java programming
+language.</p></div>
 <dl class="notes">
-<dt>Extauthor:</dt>
-<dd>Thomas Thrien - thomas.thrien@tquadrat.org</dd>
+<dt><span class="simpleTagLabel">Author:</span></dt>
+  <dd>Thomas Thrien (<a href="mailto:thomas.thrien@tquadrat.org">thomas.thrien@tquadrat.org</a>)</dd>
 
 <dt><span class="simpleTagLabel">Thanks to:</span></dt>
   <dd>A. Sundararajan</dd>
 <dt>Version:</dt>
-<dd>$Id: JavaEngine.java 878 2021-02-20 19:56:13Z tquadrat $</dd>
+<dd>$Id: JavaEngine.java 1311 2026-11-29 19:38:15Z tquadrat $</dd>
 <dt>Since:</dt>
 <dd>0.1.0</dd>
 
@@ -142,30 +143,32 @@ extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.scripti
 <div class="col-first even-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second even-row-color"><code><a href="#CLASSPATH" class="member-name-link">CLASSPATH</a></code></div>
 <div class="col-last even-row-color">
-<div class="block">The name for the variable that holds the classpath: "classpath".</div>
+<div class="block">The name for the variable that holds the classpath:
+"classpath".</div>
 </div>
 <div class="col-first odd-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second odd-row-color"><code><a href="#MAINCLASS" class="member-name-link">MAINCLASS</a></code></div>
 <div class="col-last odd-row-color">
-<div class="block">The name for the variable that holds the name of the main class:
-"mainClass".</div>
+<div class="block">The name for the variable that holds the name of the main
+class: "mainClass".</div>
 </div>
 <div class="col-first even-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second even-row-color"><code><a href="#PARENTLOADER" class="member-name-link">PARENTLOADER</a></code></div>
 <div class="col-last even-row-color">
-<div class="block">The name for the variable that holds the class of the parent class
-loader: "parentLoader".</div>
+<div class="block">The name for the variable that holds the class of the
+parent class loader: "parentLoader".</div>
 </div>
 <div class="col-first odd-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second odd-row-color"><code><a href="#SOURCEPATH" class="member-name-link">SOURCEPATH</a></code></div>
 <div class="col-last odd-row-color">
-<div class="block">The name for the variable that holds the source path (the location for
-additional source files): "sourcepath".</div>
+<div class="block">The name for the variable that holds the source path
+(the location for additional source files): "sourcepath".</div>
 </div>
 <div class="col-first even-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second even-row-color"><code><a href="#SYSPROP_PREFIX" class="member-name-link">SYSPROP_PREFIX</a></code></div>
 <div class="col-last even-row-color">
-<div class="block">For certain variables, we look for System properties.</div>
+<div class="block">For certain variables, we look for System properties. This
+is the prefix used for such System properties: "com.sun.script.java.".</div>
 </div>
 </div>
 <div class="inherited-list">
@@ -198,8 +201,9 @@ additional source files): "sourcepath".</div>
 <section class="detail" id="CLASSPATH">
 <h3>CLASSPATH</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/java/JavaEngine.html#line-48">CLASSPATH</a></span></div>
-<div class="block">The name for the variable that holds the classpath: "classpath".</div>
+<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/java/JavaEngine.html#line-51">CLASSPATH</a></span></div>
+<div class="block"><p>The name for the variable that holds the classpath:
+"classpath".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -215,9 +219,9 @@ additional source files): "sourcepath".</div>
 <section class="detail" id="MAINCLASS">
 <h3>MAINCLASS</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/java/JavaEngine.html#line-54">MAINCLASS</a></span></div>
-<div class="block">The name for the variable that holds the name of the main class:
-"mainClass".</div>
+<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/java/JavaEngine.html#line-57">MAINCLASS</a></span></div>
+<div class="block"><p>The name for the variable that holds the name of the main
+class: "mainClass".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -233,9 +237,9 @@ additional source files): "sourcepath".</div>
 <section class="detail" id="PARENTLOADER">
 <h3>PARENTLOADER</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/java/JavaEngine.html#line-60">PARENTLOADER</a></span></div>
-<div class="block">The name for the variable that holds the class of the parent class
-loader: "parentLoader".</div>
+<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/java/JavaEngine.html#line-63">PARENTLOADER</a></span></div>
+<div class="block"><p>The name for the variable that holds the class of the
+parent class loader: "parentLoader".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -251,9 +255,9 @@ loader: "parentLoader".</div>
 <section class="detail" id="SOURCEPATH">
 <h3>SOURCEPATH</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/java/JavaEngine.html#line-66">SOURCEPATH</a></span></div>
-<div class="block">The name for the variable that holds the source path (the location for
-additional source files): "sourcepath".</div>
+<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/java/JavaEngine.html#line-69">SOURCEPATH</a></span></div>
+<div class="block"><p>The name for the variable that holds the source path
+(the location for additional source files): "sourcepath".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -269,9 +273,9 @@ additional source files): "sourcepath".</div>
 <section class="detail" id="SYSPROP_PREFIX">
 <h3>SYSPROP_PREFIX</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/java/JavaEngine.html#line-74">SYSPROP_PREFIX</a></span></div>
-<div class="block">For certain variables, we look for System properties. This is the
-prefix used for such System properties: "com.sun.script.java.".</div>
+<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/java/JavaEngine.html#line-77">SYSPROP_PREFIX</a></span></div>
+<div class="block"><p>For certain variables, we look for System properties. This
+is the prefix used for such System properties: "com.sun.script.java.".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>

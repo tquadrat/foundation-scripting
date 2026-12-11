@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- *  Copyright © 2002-2021 by Thomas Thrien.
+ *  Copyright © 2002-2026 by Thomas Thrien.
  *  All Rights Reserved.
  * ============================================================================
  *  Licensed to the public under the agreements of the GNU Lesser General Public
@@ -42,16 +42,17 @@ import org.tquadrat.foundation.annotation.ClassVersion;
 import org.tquadrat.foundation.exception.ImpossibleExceptionError;
 
 /**
- *  Simple interface to the Java compiler using the JSR199 Compiler API.
+ *  <p>{@summary Simple interface to the Java compiler using the JSR199
+ *  Compiler API.}</p>
  *
  *  @author A. Sundararajan
  *  @modified    Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: JavaCompiler.java 1258 2026-06-04 18:33:06Z tquadrat $
+ *  @version $Id: JavaCompiler.java 1311 2026-11-29 19:38:15Z tquadrat $
  *  @since 0.0.5
  *
  *  @UMLGraph.link
  */
-@ClassVersion( sourceVersion = "$Id: JavaCompiler.java 1258 2026-06-04 18:33:06Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: JavaCompiler.java 1311 2026-11-29 19:38:15Z tquadrat $" )
 @API( status = INTERNAL, since = "0.0.5" )
 public final class JavaCompiler
 {
@@ -59,12 +60,12 @@ public final class JavaCompiler
     ====** Attributes **=======================================================
         \*------------*/
     /**
-     *  The compiler instance that is used.
+     *  <p>{@summary The compiler instance that is used.}</p>
      */
     private final javax.tools.JavaCompiler m_Compiler;
 
     /**
-     *  The Java file manager that is used by the compiler.
+     *  <p>{@summary The Java file manager that is used by the compiler.}</p>
      */
     private final StandardJavaFileManager m_FileManager;
 
@@ -72,7 +73,7 @@ public final class JavaCompiler
     ====** Constructors **=====================================================
         \*--------------*/
     /**
-     *  Creates a new {@code JavaCompiler} instance.
+     *  <p>{@summary {@constructor}}</p>
      */
     @SuppressWarnings( "ProhibitedExceptionThrown" )
     public JavaCompiler()
@@ -89,9 +90,9 @@ public final class JavaCompiler
     ====** Methods **==========================================================
         \*---------*/
     /**
-     *  Compiles the given source and returns the resulting byte code. Any
-     *  error messages will be written to
-     *  {@link System#err}.
+     *  <p>{@summary Compiles the given source and returns the resulting byte
+     *  code.} Any error messages will be written to
+     *  {@link System#err}.</p>
      *
      *  @param  source  The source to compile.
      *  @param  fileName    The file name that is used for the source origin.
@@ -108,9 +109,9 @@ public final class JavaCompiler
     }   //  compile()
 
     /**
-     *  Compiles the given source and returns the resulting byte code. Any
-     *  error messages will be written to the given
-     *  {@link Writer}.
+     *  <p>{@summary Compiles the given source and returns the resulting byte
+     *  code.} Any error messages will be written to the given
+     *  {@link Writer}.</p>
      *
      *  @param  fileName    The file name that is used for the source origin.
      *  @param  source  The source to compile.
@@ -123,9 +124,9 @@ public final class JavaCompiler
     }   //  compile()
 
     /**
-     *  Compiles the given source and returns the resulting byte code. Any
-     *  error messages will be written to the given
-     *  {@link Writer}.
+     *  <p>{@summary Compiles the given source and returns the resulting byte
+     *  code.} Any error messages will be written to the given
+     *  {@link Writer}.</p>
      *
      *  @param  fileName    The file name that is used for the source origin.
      *  @param  source  The source to compile.
@@ -144,9 +145,9 @@ public final class JavaCompiler
     }   //  compile()
 
     /**
-     *  Compiles the given source and returns the resulting byte code. Any
-     *  error messages will be written to the given
-     *  {@link Writer}.
+     *  <p>{@summary Compiles the given source and returns the resulting byte
+     *  code.} Any error messages will be written to the given
+     *  {@link Writer}.</p>
      *
      *  @param  fileName    The file name that is used for the source origin.
      *  @param  source  The source to compile.
@@ -171,9 +172,9 @@ public final class JavaCompiler
     }   //  compile()
 
     /**
-     *  Compiles the given source and returns the resulting byte code. Any
-     *  error messages will be written to the given
-     *  {@link Writer}.
+     *  <p>{@summary Compiles the given source and returns the resulting byte
+     *  code.} Any error messages will be written to the given
+     *  {@link Writer}.</p>
      *
      *  @param  fileName    The file name that is used for the source origin.
      *  @param  source  The source to compile.

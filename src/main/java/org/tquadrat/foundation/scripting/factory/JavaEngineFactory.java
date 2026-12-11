@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- *  Copyright © 2002-2023 by Thomas Thrien.
+ *  Copyright © 2002-2026 by Thomas Thrien.
  *  All Rights Reserved.
  * ============================================================================
  *  Licensed to the public under the agreements of the GNU Lesser General Public
@@ -43,17 +43,17 @@ import org.tquadrat.foundation.annotation.ClassVersion;
 import org.tquadrat.foundation.scripting.internal.JavaEngineImpl;
 
 /**
- *  This is script engine factory for the Foundation &quot;Java&quot; script
- *  engine.
+ *  <p>{@summary This is script engine factory for the Foundation
+ *  &quot;Java&quot; script engine.}</p>
  *
  *  @author A. Sundararajan
  *  @modified    Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: JavaEngineFactory.java 1070 2023-09-29 17:09:34Z tquadrat $
+ *  @version $Id: JavaEngineFactory.java 1311 2026-11-29 19:38:15Z tquadrat $
  *  @since 0.0.5
  *
  *  @UMLGraph.link
  */
-@ClassVersion( sourceVersion = "$Id: JavaEngineFactory.java 1070 2023-09-29 17:09:34Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: JavaEngineFactory.java 1311 2026-11-29 19:38:15Z tquadrat $" )
 @API( status = STABLE, since = "0.0.5" )
 public class JavaEngineFactory implements ScriptEngineFactory
 {
@@ -61,18 +61,20 @@ public class JavaEngineFactory implements ScriptEngineFactory
     ====** Constants **========================================================
         \*-----------*/
     /**
-     *  The name of the script engine for the Java language: {@value}.
+     *  <p>{@summary The name of the script engine for the Java language:
+     *  {@value}.}</p>
      */
     public static final String ENGINE_NAME = "Foundation Java";
 
     /**
-     *  The extension for source files for this script engine: {@value}.
+     *  <p>{@summary The extension for source files for this script engine:
+     *  {@value}.}</p>
      */
     public static final String EXTENSION = "java";
 
     /**
-     *  The name of the language that is supported by this script engine:
-     *  {@value}.
+     *  <p>{@summary The name of the language that is supported by this script
+     *  engine: {@value}.}</p>
      */
     public static final String LANGUAGE_NAME = "Java";
 
@@ -80,7 +82,7 @@ public class JavaEngineFactory implements ScriptEngineFactory
     ====** Attributes **=======================================================
         \*------------*/
     /**
-     *  The internal class counter.
+     *  <p>{@summary The internal class counter.}</p>
      *
      *  @see #getClassName()
      *  @see #getNextClassNumber()
@@ -91,21 +93,20 @@ public class JavaEngineFactory implements ScriptEngineFactory
     ====** Static Initialisations **===========================================
         \*------------------------*/
     /**
-     *  The supported extensions of the script files for this engine.
+     *  <p>{@summary The supported extensions of the script files for this
+     *  engine.}</p>
      */
-    @SuppressWarnings( "StaticCollection" )
     private static final List<String> m_Extensions;
 
     /**
-     *  The mime types of script file that are recognised by this engine.
+     *  <p>{@summary The mime types of script file that are recognised by this
+     *  engine.}</p>
      */
-    @SuppressWarnings( "StaticCollection" )
     private static final List<String> m_MimeTypes;
 
     /**
-     *  The names of the supported languages.
+     *  <p>{@summary The names of the supported languages.}</p>
      */
-    @SuppressWarnings( "StaticCollection" )
     private static final List<String> m_Names;
 
     static
@@ -119,7 +120,7 @@ public class JavaEngineFactory implements ScriptEngineFactory
     ====** Constructors **=====================================================
         \*--------------*/
     /**
-     *  Creates a new instance of {@code JavaEngineFactory}.
+     *  <p>{@summary {@constructor}}</p>
      */
     public JavaEngineFactory() {}
 
@@ -127,8 +128,8 @@ public class JavaEngineFactory implements ScriptEngineFactory
     ====** Methods **==========================================================
         \*---------*/
     /**
-     *  Generates a unique class name; used by
-     *  {@link #getProgram(String...)}.
+     *  <p>{@summary Generates a unique class name; used by
+     *  {@link #getProgram(String...)}.}</p>
      *
      *  @return The new class name.
      */
@@ -159,7 +160,6 @@ public class JavaEngineFactory implements ScriptEngineFactory
     /**
      *  {@inheritDoc}
      */
-    @SuppressWarnings( "AssignmentOrReturnOfFieldWithMutableType" )
     @Override
     public final List<String> getExtensions() { return m_Extensions; }
 
@@ -183,7 +183,7 @@ public class JavaEngineFactory implements ScriptEngineFactory
     @Override
     public final String getMethodCallSyntax( final String objectName, final String methodName, final String... args )
     {
-        final var retValue = new StringBuilder( requireNonNullArgument( objectName, "objectName" ) )
+        final var buffer = new StringBuilder( requireNonNullArgument( objectName, "objectName" ) )
             .append( "." )
             .append( requireNonNullArgument( methodName, "methodName" ) )
             .append( "(" );
@@ -191,30 +191,30 @@ public class JavaEngineFactory implements ScriptEngineFactory
         {
             final var joiner = new StringJoiner( ", ", " ", " " );
             for( final var arg : args ) joiner.add( arg );
-            retValue.append( joiner.toString() );
+            buffer.append( joiner.toString() );
         }
-        retValue.append( ")" );
+        buffer.append( ")" );
+
+        final var retValue = buffer.toString();
 
         //---* Done *----------------------------------------------------------
-        return retValue.toString();
+        return retValue;
     }   //  getMethodCallSyntax()
 
     /**
      *  {@inheritDoc}
      */
-    @SuppressWarnings( "AssignmentOrReturnOfFieldWithMutableType" )
     @Override
     public final List<String> getMimeTypes() { return m_MimeTypes; }
 
     /**
      *  {@inheritDoc}
      */
-    @SuppressWarnings( "AssignmentOrReturnOfFieldWithMutableType" )
     @Override
     public final List<String> getNames() { return m_Names; }
 
     /**
-     *  Determines the next class number.
+     *  <p>{@summary Determines the next class number.}</p>
      *
      *  @return The next class number.
      */
@@ -263,8 +263,8 @@ public class JavaEngineFactory implements ScriptEngineFactory
          * We generate a Main class with main method that contains all the
          * given statements.
          */
-        final var retValue = new StringBuilder();
-        retValue.append( "class " )
+        final var buffer = new StringBuilder();
+        buffer.append( "class " )
             .append( getClassName() )
             .append(
                 """
@@ -279,22 +279,24 @@ public class JavaEngineFactory implements ScriptEngineFactory
             {
                 if( isNotEmpty( statement ) )
                 {
-                    retValue.append( "        " ).append( statement );
+                    buffer.append( "        " ).append( statement );
                     if( !statement.endsWith( ";" ) )
                     {
-                        retValue.append( ";");
+                        buffer.append( ";");
                     }
                 }
-                retValue.append( "\n" );
+                buffer.append( "\n" );
             }
         }
-        retValue.append(
+        buffer.append(
             """
                 }
             }""" );
 
+        final var retValue = buffer.toString();
+
         //---* Done *----------------------------------------------------------
-        return retValue.toString();
+        return retValue;
     }   //  getProgram()
 
     /**

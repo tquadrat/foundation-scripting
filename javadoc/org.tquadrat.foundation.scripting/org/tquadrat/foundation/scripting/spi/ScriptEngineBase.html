@@ -26,7 +26,7 @@ loadScripts(document, 'script');</script>
 <noscript>
 <div>JavaScript is disabled on your browser.</div>
 </noscript>
-<header role="banner"><div style="overflow:auto;"><img src="../../../../../../resources/tquadrat_logo.jpg" alt="tquadrat.org"style="float:right;"><div style="font-family:sans-serif;font-size:40px;font-weight:bold;padding-left:30px;"><p>tquadrat's <i>Foundation</i> Library<br>org.tquadrat.foundation.scripting 0.25.16 API</p></div>      <p>Build: 2026-11-24T01:11:21.302968564Z[UTC]</p>      </div>
+<header role="banner"><div style="overflow:auto;"><img src="../../../../../../resources/tquadrat_logo.jpg" alt="tquadrat.org"style="float:right;"><div style="font-family:sans-serif;font-size:40px;font-weight:bold;padding-left:30px;"><p>tquadrat's <i>Foundation</i> Library<br>org.tquadrat.foundation.scripting 0.25.16 API</p></div>      <p>Build: 2026-12-11T19:44:33.483850004Z[UTC]</p>      </div>
 <nav role="navigation">
 <!-- ========= START OF TOP NAVBAR ======= -->
 <div class="top-nav" id="navbar-top">
@@ -108,20 +108,20 @@ loadScripts(document, 'script');</script>
 </dl>
 <hr>
 <div class="horizontal-scroll">
-<div class="type-signature"><span class="annotations"><a href="https://tquadrat.github.io/foundation-base/javadoc/org.tquadrat.foundation.base/org/tquadrat/foundation/annotation/ClassVersion.html" title="class or interface in org.tquadrat.foundation.annotation" class="external-link">@ClassVersion</a>(<a href="https://tquadrat.github.io/foundation-base/javadoc/org.tquadrat.foundation.base/org/tquadrat/foundation/annotation/ClassVersion.html#sourceVersion()" title="class or interface in org.tquadrat.foundation.annotation" class="external-link">sourceVersion</a>="$Id: ScriptEngineBase.java 1258 2026-06-04 18:33:06Z tquadrat $")
+<div class="type-signature"><span class="annotations"><a href="https://tquadrat.github.io/foundation-base/javadoc/org.tquadrat.foundation.base/org/tquadrat/foundation/annotation/ClassVersion.html" title="class or interface in org.tquadrat.foundation.annotation" class="external-link">@ClassVersion</a>(<a href="https://tquadrat.github.io/foundation-base/javadoc/org.tquadrat.foundation.base/org/tquadrat/foundation/annotation/ClassVersion.html#sourceVersion()" title="class or interface in org.tquadrat.foundation.annotation" class="external-link">sourceVersion</a>="$Id: ScriptEngineBase.java 1311 2026-11-29 19:38:15Z tquadrat $")
 <a href="https://apiguardian-team.github.io/apiguardian/docs/current/api/org/apiguardian/api/API.html" title="class or interface in org.apiguardian.api" class="external-link">@API</a>(<a href="https://apiguardian-team.github.io/apiguardian/docs/current/api/org/apiguardian/api/API.html#status()" title="class or interface in org.apiguardian.api" class="external-link">status</a>=<a href="https://apiguardian-team.github.io/apiguardian/docs/current/api/org/apiguardian/api/API.Status.html#INTERNAL" title="class or interface in org.apiguardian.api" class="external-link">INTERNAL</a>,
      <a href="https://apiguardian-team.github.io/apiguardian/docs/current/api/org/apiguardian/api/API.html#since()" title="class or interface in org.apiguardian.api" class="external-link">since</a>="0.0.5")
-</span><span class="modifiers">public abstract class </span><span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/spi/ScriptEngineBase.html#line-48">ScriptEngineBase</a></span>
+</span><span class="modifiers">public abstract class </span><span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/spi/ScriptEngineBase.html#line-46">ScriptEngineBase</a></span>
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.scripting/javax/script/AbstractScriptEngine.html" title="class or interface in javax.script" class="external-link">AbstractScriptEngine</a></span></div>
-<div class="block">This class is meant as a base class for a concrete implementation of a
-script engine. Based on
+<div class="block"><p>This class is meant as a base class for a concrete
+implementation of a script engine. Based on
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.scripting/javax/script/AbstractScriptEngine.html" title="class or interface in javax.script" class="external-link"><code>AbstractScriptEngine</code></a>
-it will provide some additional methods for convenience.</div>
+it will provide some additional methods for convenience.</p></div>
 <dl class="notes">
-<dt>Extauthor:</dt>
-<dd>Thomas Thrien - thomas.thrien@tquadrat.org</dd>
+<dt><span class="simpleTagLabel">Author:</span></dt>
+  <dd>Thomas Thrien (<a href="mailto:thomas.thrien@tquadrat.org">thomas.thrien@tquadrat.org</a>)</dd>
 <dt>Version:</dt>
-<dd>$Id: ScriptEngineBase.java 1258 2026-06-04 18:33:06Z tquadrat $</dd>
+<dd>$Id: ScriptEngineBase.java 1311 2026-11-29 19:38:15Z tquadrat $</dd>
 <dt>Since:</dt>
 <dd>0.0.5</dd>
 
@@ -159,13 +159,13 @@ it will provide some additional methods for convenience.</div>
 <div class="col-first even-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second even-row-color"><code><a href="#ARGUMENTS" class="member-name-link">ARGUMENTS</a></code></div>
 <div class="col-last even-row-color">
-<div class="block">The name for the variable that holds the command line arguments:
-"arguments".</div>
+<div class="block">The name for the variable that holds the command line
+arguments: "arguments".</div>
 </div>
 <div class="col-first odd-row-color"><code>private <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.scripting/javax/script/ScriptEngineFactory.html" title="class or interface in javax.script" class="external-link">ScriptEngineFactory</a></code></div>
 <div class="col-second odd-row-color"><code><a href="#m_EngineFactory" class="member-name-link">m_EngineFactory</a></code></div>
 <div class="col-last odd-row-color">
-<div class="block">The factory that created this engine; may be <code>null</code></div>
+<div class="block">The factory that created this engine; may be <code>null</code>.</div>
 </div>
 </div>
 <div class="inherited-list">
@@ -188,12 +188,12 @@ it will provide some additional methods for convenience.</div>
 <div class="col-first even-row-color"><code>protected </code></div>
 <div class="col-constructor-name even-row-color"><code><a href="#%3Cinit%3E()" class="member-name-link">ScriptEngineBase</a>()</code></div>
 <div class="col-last even-row-color">
-<div class="block">Creates a new <code>ScriptEngineBase</code> instance.</div>
+<div class="block">Creates a new instance of <code>ScriptEngineBase</code>.</div>
 </div>
 <div class="col-first odd-row-color"><code>protected </code></div>
 <div class="col-constructor-name odd-row-color"><code><a href="#%3Cinit%3E(javax.script.ScriptEngineFactory)" class="member-name-link">ScriptEngineBase</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.scripting/javax/script/ScriptEngineFactory.html" title="class or interface in javax.script" class="external-link">ScriptEngineFactory</a>&nbsp;factory)</code></div>
 <div class="col-last odd-row-color">
-<div class="block">Creates a new <code>ScriptEngineBase</code> instance.</div>
+<div class="block">Creates a new instance of <code>ScriptEngineBase</code>.</div>
 </div>
 </div>
 </section>
@@ -254,9 +254,9 @@ into a String.</div>
 <section class="detail" id="ARGUMENTS">
 <h3>ARGUMENTS</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/spi/ScriptEngineBase.html#line-59">ARGUMENTS</a></span></div>
-<div class="block">The name for the variable that holds the command line arguments:
-"arguments".</div>
+<div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/spi/ScriptEngineBase.html#line-57">ARGUMENTS</a></span></div>
+<div class="block"><p>The name for the variable that holds the command line
+arguments: "arguments".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -272,8 +272,8 @@ into a String.</div>
 <section class="detail" id="m_EngineFactory">
 <h3>m_EngineFactory</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private volatile</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.scripting/javax/script/ScriptEngineFactory.html" title="class or interface in javax.script" class="external-link">ScriptEngineFactory</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/spi/ScriptEngineBase.html#line-67">m_EngineFactory</a></span></div>
-<div class="block">The factory that created this engine; may be <code>null</code></div>
+<div class="member-signature"><span class="modifiers">private volatile</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.scripting/javax/script/ScriptEngineFactory.html" title="class or interface in javax.script" class="external-link">ScriptEngineFactory</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/spi/ScriptEngineBase.html#line-65">m_EngineFactory</a></span></div>
+<div class="block"><p>The factory that created this engine; may be <code>null</code>.</p></div>
 </div>
 </section>
 </li>
@@ -289,8 +289,8 @@ into a String.</div>
 <section class="detail" id="&lt;init&gt;()">
 <h3>ScriptEngineBase</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">protected</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/spi/ScriptEngineBase.html#line-75">ScriptEngineBase</a></span>()</div>
-<div class="block">Creates a new <code>ScriptEngineBase</code> instance.</div>
+<div class="member-signature"><span class="modifiers">protected</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/spi/ScriptEngineBase.html#line-73">ScriptEngineBase</a></span>()</div>
+<div class="block"><p>Creates a new instance of <code>ScriptEngineBase</code>.</p></div>
 </div>
 </section>
 </li>
@@ -298,8 +298,8 @@ into a String.</div>
 <section class="detail" id="&lt;init&gt;(javax.script.ScriptEngineFactory)">
 <h3>ScriptEngineBase</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">protected</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/spi/ScriptEngineBase.html#line-83">ScriptEngineBase</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.scripting/javax/script/ScriptEngineFactory.html" title="class or interface in javax.script" class="external-link">ScriptEngineFactory</a>&nbsp;factory)</span></div>
-<div class="block">Creates a new <code>ScriptEngineBase</code> instance.</div>
+<div class="member-signature"><span class="modifiers">protected</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/spi/ScriptEngineBase.html#line-81">ScriptEngineBase</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.scripting/javax/script/ScriptEngineFactory.html" title="class or interface in javax.script" class="external-link">ScriptEngineFactory</a>&nbsp;factory)</span></div>
+<div class="block"><p>Creates a new instance of <code>ScriptEngineBase</code>.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>factory</code> - The reference to the engine factory; may be
@@ -320,7 +320,7 @@ into a String.</div>
 <section class="detail" id="createBindings()">
 <h3>createBindings</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.scripting/javax/script/Bindings.html" title="class or interface in javax.script" class="external-link">Bindings</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/spi/ScriptEngineBase.html#line-96">createBindings</a></span>()</div>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.scripting/javax/script/Bindings.html" title="class or interface in javax.script" class="external-link">Bindings</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/spi/ScriptEngineBase.html#line-94">createBindings</a></span>()</div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -336,7 +336,7 @@ into a String.</div>
 <section class="detail" id="getFactory()">
 <h3>getFactory</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.scripting/javax/script/ScriptEngineFactory.html" title="class or interface in javax.script" class="external-link">ScriptEngineFactory</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/spi/ScriptEngineBase.html#line-104">getFactory</a></span>()</div>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.scripting/javax/script/ScriptEngineFactory.html" title="class or interface in javax.script" class="external-link">ScriptEngineFactory</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/spi/ScriptEngineBase.html#line-102">getFactory</a></span>()</div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -352,11 +352,11 @@ into a String.</div>
 <section class="detail" id="readToString(java.io.Reader)">
 <h3>readToString</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">protected static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/spi/ScriptEngineBase.html#line-116">readToString</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/io/Reader.html" title="class or interface in java.io" class="external-link">Reader</a>&nbsp;reader)</span>
+<div class="member-signature"><span class="modifiers">protected static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/spi/ScriptEngineBase.html#line-114">readToString</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/io/Reader.html" title="class or interface in java.io" class="external-link">Reader</a>&nbsp;reader)</span>
                                     throws <span class="exceptions"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.scripting/javax/script/ScriptException.html" title="class or interface in javax.script" class="external-link">ScriptException</a></span></div>
-<div class="block">Reads the complete contents from a
+<div class="block"><p>Reads the complete contents from a
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/io/Reader.html" title="class or interface in java.io" class="external-link"><code>Reader</code></a>
-into a String.</div>
+into a String.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>reader</code> - The reader</dd>
@@ -372,8 +372,8 @@ into a String.</div>
 <section class="detail" id="setFactory(javax.script.ScriptEngineFactory)">
 <h3>setFactory</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/spi/ScriptEngineBase.html#line-138">setFactory</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.scripting/javax/script/ScriptEngineFactory.html" title="class or interface in javax.script" class="external-link">ScriptEngineFactory</a>&nbsp;factory)</span></div>
-<div class="block">Sets a new script factory.</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/spi/ScriptEngineBase.html#line-135">setFactory</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.scripting/javax/script/ScriptEngineFactory.html" title="class or interface in javax.script" class="external-link">ScriptEngineFactory</a>&nbsp;factory)</span></div>
+<div class="block"><p>Sets a new script factory.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>factory</code> - The new factory; can be <code>null</code>.</dd>

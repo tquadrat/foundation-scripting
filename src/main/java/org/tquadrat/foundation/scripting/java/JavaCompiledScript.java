@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- *  Copyright © 2002-2021 by Thomas Thrien.
+ *  Copyright © 2002-2026 by Thomas Thrien.
  *  All Rights Reserved.
  * ============================================================================
  *  Licensed to the public under the agreements of the GNU Lesser General Public
@@ -26,16 +26,16 @@ import org.apiguardian.api.API;
 import org.tquadrat.foundation.annotation.ClassVersion;
 
 /**
- *  The base class for an implementation of
+ *  <p>{@summary The base class for an implementation of
  *  {@link CompiledScript}
- *  for the Java language.
+ *  for the Java language.}</p>
  *
- *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: JavaCompiledScript.java 878 2021-02-20 19:56:13Z tquadrat $
+ *  @author Thomas Thrien - thomas.thrien@tquadrat.org
+ *  @version $Id: JavaCompiledScript.java 1311 2026-11-29 19:38:15Z tquadrat $
  *  @UMLGraph.link
  *  @since 0.1.0
  */
-@ClassVersion( sourceVersion = "$Id: JavaCompiledScript.java 878 2021-02-20 19:56:13Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: JavaCompiledScript.java 1311 2026-11-29 19:38:15Z tquadrat $" )
 @API( status = STABLE, since = "0.1.0" )
 public abstract sealed class JavaCompiledScript extends CompiledScript
     permits org.tquadrat.foundation.scripting.internal.JavaEngineImpl.JavaCompiledScriptImpl
@@ -44,7 +44,7 @@ public abstract sealed class JavaCompiledScript extends CompiledScript
     ====** Attributes **=======================================================
         \*------------*/
     /**
-     *  The class that is represented by this object.
+     *  <p>{@summary The class that is represented by this object.}</p>
      */
     private final Class<?> m_ScriptClass;
 
@@ -52,7 +52,7 @@ public abstract sealed class JavaCompiledScript extends CompiledScript
     ====** Constructors **=====================================================
         \*--------------*/
     /**
-     *  Creates a new {@code JavaCompiledScript} instance.
+     *  <p>{@summary {@constructor}}</p>
      *
      *  @param  scriptClass The class that is represented by this compiled
      *      script.
@@ -66,8 +66,8 @@ public abstract sealed class JavaCompiledScript extends CompiledScript
     ====** Methods **==========================================================
         \*---------*/
     /**
-     *  Returns a reference to the Java class that is represented by this
-     *  script.
+     *  <p>{@summary Returns a reference to the Java class that is represented
+     *  by this script.}</p>
      *
      *  @return The reference to the class object.
      */

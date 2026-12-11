@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- *  Copyright © 2002-2021 by Thomas Thrien.
+ *  Copyright © 2002-2026 by Thomas Thrien.
  *  All Rights Reserved.
  * ============================================================================
  *  Licensed to the public under the agreements of the GNU Lesser General Public
@@ -26,56 +26,55 @@ import org.apiguardian.api.API;
 import org.tquadrat.foundation.annotation.ClassVersion;
 
 /**
- *  This is the script engine for the Java programming language.
+ *  <p>{@summary This is the script engine for the Java programming
+ *  language.}</p>
  *
- *  @extauthor  Thomas Thrien - thomas.thrien@tquadrat.org
+ *  @author  Thomas Thrien - thomas.thrien@tquadrat.org
  *  @thanks A. Sundararajan
- *  @version $Id: JavaEngine.java 878 2021-02-20 19:56:13Z tquadrat $
+ *  @version $Id: JavaEngine.java 1311 2026-11-29 19:38:15Z tquadrat $
  *  @since 0.1.0
  *
  *  @UMLGraph.link
  */
-@ClassVersion( sourceVersion = "$Id: JavaEngine.java 878 2021-02-20 19:56:13Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: JavaEngine.java 1311 2026-11-29 19:38:15Z tquadrat $" )
 @API( status = STABLE, since = "0.1.0" )
-public sealed interface JavaEngine extends ScriptEngine, Compilable permits org.tquadrat.foundation.scripting.internal.JavaEngineImpl
+public sealed interface JavaEngine extends ScriptEngine, Compilable
+    permits org.tquadrat.foundation.scripting.internal.JavaEngineImpl
 {
         /*-----------*\
     ====** Constants **========================================================
         \*-----------*/
     /**
-     *  The name for the variable that holds the classpath: {@value}.
+     *  <p>{@summary The name for the variable that holds the classpath:
+     *  {@value}.}</p>
      */
     public static final String CLASSPATH = "classpath";
 
     /**
-     *  The name for the variable that holds the name of the main class:
-     *  {@value}.
+     *  <p>{@summary The name for the variable that holds the name of the main
+     *  class: {@value}.}</p>
      */
     public static final String MAINCLASS = "mainClass";
 
     /**
-     *  The name for the variable that holds the class of the parent class
-     *  loader: {@value}.
+     *  <p>{@summary The name for the variable that holds the class of the
+     *  parent class loader: {@value}.}</p>
      */
     public static final String PARENTLOADER = "parentLoader";
 
     /**
-     *  The name for the variable that holds the source path (the location for
-     *  additional source files): {@value}.
+     *  <p>{@summary The name for the variable that holds the source path
+     *  (the location for additional source files): {@value}.}</p>
      */
     public static final String SOURCEPATH = "sourcepath";
 
     /**
-     *  For certain variables, we look for System properties. This is the
-     *  prefix used for such System properties: {@value}.
+     *  <p>{@summary For certain variables, we look for System properties. This
+     *  is the prefix used for such System properties: {@value}.}</p>
      *
      *  @see System#getProperties()
      */
     public static final String SYSPROP_PREFIX = "com.sun.script.java.";
-
-        /*---------*\
-    ====** Methods **==========================================================
-        \*---------*/
 }
 //  class JavaEngine
 

@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- * Copyright © 2002-2021 by Thomas Thrien.
+ * Copyright © 2002-2026 by Thomas Thrien.
  * All Rights Reserved.
  * ============================================================================
  *
@@ -17,8 +17,8 @@
  */
 
 /**
- *  Foundation <i>Scripting</i> provides scripting capabilities (JSR223) to the
- *  Foundation library set.
+ *  <p>{@summary Foundation <i>Scripting</i> provides scripting capabilities
+ *  (JSR223) to the Foundation library set.}</p>
  *
  *  @provides javax.script.ScriptEngineFactory  The Script Engine Factory for
  *      the Java programming language.

@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- *  Copyright © 2002-2025 by Thomas Thrien.
+ *  Copyright © 2002-2026 by Thomas Thrien.
  *  All Rights Reserved.
  * ============================================================================
  *  Licensed to the public under the agreements of the GNU Lesser General Public
@@ -42,18 +42,18 @@ import org.tquadrat.foundation.annotation.ClassVersion;
 import org.tquadrat.foundation.exception.ImpossibleExceptionError;
 
 /**
- *  An implementation of
+ *  <p>{@summary An implementation of
  *  {@link ClassLoader}
- *  that loads {@code .class} bytes from memory.
+ *  that loads {@code .class} bytes from memory.}</p>
  *
  *  @author A. Sundararajan
  *  @modified    Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: MemoryClassLoader.java 1258 2026-06-04 18:33:06Z tquadrat $
+ *  @version $Id: MemoryClassLoader.java 1311 2026-11-29 19:38:15Z tquadrat $
  *  @since 0.0.5
  *
  *  @UMLGraph.link
  */
-@ClassVersion( sourceVersion = "$Id: MemoryClassLoader.java 1258 2026-06-04 18:33:06Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: MemoryClassLoader.java 1311 2026-11-29 19:38:15Z tquadrat $" )
 @API( status = INTERNAL, since = "0.0.5" )
 public final class MemoryClassLoader extends URLClassLoader
 {
@@ -61,10 +61,10 @@ public final class MemoryClassLoader extends URLClassLoader
     ====** Attributes **=======================================================
         \*------------*/
    /**
-    *  The byte code that was loaded by this class loader instance. The name of
-    *  the class is the key to the map, the value is the byte code of that
-    *  class.<br>
-    *  <br>This is a reference to a map instance maintained elsewhere!
+    *  <p>{@summary The byte code that was loaded by this class loader
+    *  instance.} The name of the class is the key to the map, the value is the
+    *  byte code of that class.</p>
+    *  <p>This is a reference to a map instance maintained elsewhere!</p>
     */
     private final Map<String,byte []> m_ClassBytes;
 
@@ -72,7 +72,7 @@ public final class MemoryClassLoader extends URLClassLoader
     ====** Constructors **=====================================================
         \*--------------*/
     /**
-     *  Creates a new {@code MemoryClassLoader} instance.
+     *  <p>{@summary {@constructor}}</p>
      *
      *  @param  classBytes  The reference for the buffer with the byte code.
      *  @param  classPath   The {@code CLASSPATH}.
@@ -85,7 +85,7 @@ public final class MemoryClassLoader extends URLClassLoader
     }   //  MemoryClassLoader()
 
     /**
-     *  Creates a new {@code MemoryClassLoader} instance.
+     *  <p>{@summary {@constructor}}</p>
      *
      *  @param  classBytes  The reference for the buffer with the byte code.
      *  @param  classPath   The classpath.
@@ -122,7 +122,8 @@ public final class MemoryClassLoader extends URLClassLoader
     }   //  findClass()
 
     /**
-     *  Loads all the classes that are loadable by this classloader.
+     *  <p>{@summary Loads all the classes that are loadable by this
+     *  classloader.}</p>
      *
      *  @return All the classes.
      *  @throws ClassNotFoundException  A class could not be loaded.
@@ -142,8 +143,8 @@ public final class MemoryClassLoader extends URLClassLoader
     }   //  loadAll()
 
     /**
-     *  Translates the {@code CLASSPATH} string into an array of
-     *  {@link URL}s.
+     *  <p>{@summary Translates the {@code CLASSPATH} string into an array of
+     *  {@link URL}s.}</p>
      *
      *  @param  classPath   The {@code CLASSPATH} string.
      *  @return The URLs.

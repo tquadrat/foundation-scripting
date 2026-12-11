@@ -28,7 +28,7 @@ loadScripts(document, 'script');</script>
 <noscript>
 <div>JavaScript is disabled on your browser.</div>
 </noscript>
-<header role="banner"><div style="overflow:auto;"><img src="../../../../../../resources/tquadrat_logo.jpg" alt="tquadrat.org"style="float:right;"><div style="font-family:sans-serif;font-size:40px;font-weight:bold;padding-left:30px;"><p>tquadrat's <i>Foundation</i> Library<br>org.tquadrat.foundation.scripting 0.25.16 API</p></div>      <p>Build: 2026-11-24T01:11:21.302968564Z[UTC]</p>      </div>
+<header role="banner"><div style="overflow:auto;"><img src="../../../../../../resources/tquadrat_logo.jpg" alt="tquadrat.org"style="float:right;"><div style="font-family:sans-serif;font-size:40px;font-weight:bold;padding-left:30px;"><p>tquadrat's <i>Foundation</i> Library<br>org.tquadrat.foundation.scripting 0.25.16 API</p></div>      <p>Build: 2026-12-11T19:44:33.483850004Z[UTC]</p>      </div>
 <nav role="navigation">
 <!-- ========= START OF TOP NAVBAR ======= -->
 <div class="top-nav" id="navbar-top">
@@ -108,14 +108,14 @@ loadScripts(document, 'script');</script>
 </dl>
 <hr>
 <div class="horizontal-scroll">
-<div class="type-signature"><span class="annotations"><a href="https://tquadrat.github.io/foundation-base/javadoc/org.tquadrat.foundation.base/org/tquadrat/foundation/annotation/ClassVersion.html" title="class or interface in org.tquadrat.foundation.annotation" class="external-link">@ClassVersion</a>(<a href="https://tquadrat.github.io/foundation-base/javadoc/org.tquadrat.foundation.base/org/tquadrat/foundation/annotation/ClassVersion.html#sourceVersion()" title="class or interface in org.tquadrat.foundation.annotation" class="external-link">sourceVersion</a>="$Id: MemoryJavaFileManager.java 1070 2023-09-29 17:09:34Z tquadrat $")
+<div class="type-signature"><span class="annotations"><a href="https://tquadrat.github.io/foundation-base/javadoc/org.tquadrat.foundation.base/org/tquadrat/foundation/annotation/ClassVersion.html" title="class or interface in org.tquadrat.foundation.annotation" class="external-link">@ClassVersion</a>(<a href="https://tquadrat.github.io/foundation-base/javadoc/org.tquadrat.foundation.base/org/tquadrat/foundation/annotation/ClassVersion.html#sourceVersion()" title="class or interface in org.tquadrat.foundation.annotation" class="external-link">sourceVersion</a>="$Id: MemoryJavaFileManager.java 1311 2026-11-29 19:38:15Z tquadrat $")
 <a href="https://apiguardian-team.github.io/apiguardian/docs/current/api/org/apiguardian/api/API.html" title="class or interface in org.apiguardian.api" class="external-link">@API</a>(<a href="https://apiguardian-team.github.io/apiguardian/docs/current/api/org/apiguardian/api/API.html#status()" title="class or interface in org.apiguardian.api" class="external-link">status</a>=<a href="https://apiguardian-team.github.io/apiguardian/docs/current/api/org/apiguardian/api/API.Status.html#INTERNAL" title="class or interface in org.apiguardian.api" class="external-link">INTERNAL</a>,
      <a href="https://apiguardian-team.github.io/apiguardian/docs/current/api/org/apiguardian/api/API.html#since()" title="class or interface in org.apiguardian.api" class="external-link">since</a>="0.0.5")
 </span><span class="modifiers">public final class </span><span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/internal/MemoryJavaFileManager.html#line-59">MemoryJavaFileManager</a></span>
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/tools/ForwardingJavaFileManager.html" title="class or interface in javax.tools" class="external-link">ForwardingJavaFileManager</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/tools/JavaFileManager.html" title="class or interface in javax.tools" class="external-link">JavaFileManager</a>&gt;</span></div>
-<div class="block">An implementation of
+<div class="block"><p>An implementation of
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/tools/JavaFileManager.html" title="class or interface in javax.tools" class="external-link"><code>JavaFileManager</code></a>
-that keeps compiled <code>.class</code> bytes in memory.</div>
+that keeps compiled <code>.class</code> bytes in memory.</p></div>
 <dl class="notes">
 <dt><span class="simpleTagLabel">Author:</span></dt>
   <dd>A. Sundararajan</dd>
@@ -123,7 +123,7 @@ that keeps compiled <code>.class</code> bytes in memory.</div>
 <dt><span class="simpleTagLabel">Modified by:</span></dt>
   <dd>Thomas Thrien (<a href="mailto:thomas.thrien@tquadrat.org">thomas.thrien@tquadrat.org</a>)</dd>
 <dt>Version:</dt>
-<dd>$Id: MemoryJavaFileManager.java 1070 2023-09-29 17:09:34Z tquadrat $</dd>
+<dd>$Id: MemoryJavaFileManager.java 1311 2026-11-29 19:38:15Z tquadrat $</dd>
 <dt>Since:</dt>
 <dd>0.0.5</dd>
 
@@ -161,7 +161,8 @@ that keeps compiled <code>.class</code> bytes in memory.</div>
 <div class="col-first even-row-color"><code>private class&nbsp;</code></div>
 <div class="col-second even-row-color"><code><a href="MemoryJavaFileManager.ClassOutputBuffer.html" class="type-name-link" title="class in org.tquadrat.foundation.scripting.internal">MemoryJavaFileManager.ClassOutputBuffer</a></code></div>
 <div class="col-last even-row-color">
-<div class="block">A file object that stores Java byte code into the classBytes map.</div>
+<div class="block">A file object that stores Java byte code into the
+<code>classBytes</code> map.</div>
 </div>
 <div class="col-first odd-row-color"><code>private static class&nbsp;</code></div>
 <div class="col-second odd-row-color"><code><a href="MemoryJavaFileManager.StringInputBuffer.html" class="type-name-link" title="class in org.tquadrat.foundation.scripting.internal">MemoryJavaFileManager.StringInputBuffer</a></code></div>
@@ -191,7 +192,8 @@ that keeps compiled <code>.class</code> bytes in memory.</div>
 <div class="col-first odd-row-color"><code>private <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Map.html" title="class or interface in java.util" class="external-link">Map</a><wbr>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>,<wbr>byte[]&gt;</code></div>
 <div class="col-second odd-row-color"><code><a href="#m_ClassBytes" class="member-name-link">m_ClassBytes</a></code></div>
 <div class="col-last odd-row-color">
-<div class="block">The byte code that is stored by this file manager instance.</div>
+<div class="block">The byte code that is stored by this file manager
+instance.</div>
 </div>
 </div>
 <div class="inherited-list">
@@ -209,7 +211,7 @@ that keeps compiled <code>.class</code> bytes in memory.</div>
 <div class="table-header col-last">Description</div>
 <div class="col-constructor-name even-row-color"><code><a href="#%3Cinit%3E(javax.tools.JavaFileManager)" class="member-name-link">MemoryJavaFileManager</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/tools/JavaFileManager.html" title="class or interface in javax.tools" class="external-link">JavaFileManager</a>&nbsp;parent)</code></div>
 <div class="col-last even-row-color">
-<div class="block">Creates a new <code>MemoryJavaFileManager</code> instance.</div>
+<div class="block">Creates a new instance of <code>MemoryJavaFileManager</code>.</div>
 </div>
 </div>
 </section>
@@ -230,10 +232,7 @@ that keeps compiled <code>.class</code> bytes in memory.</div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"></div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final void</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#flush()" class="member-name-link">flush</a>()</code></div>
-<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block"><br>
-<br>This implementation does nothing.</div>
-</div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"></div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Map.html" title="class or interface in java.util" class="external-link">Map</a><wbr>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>,<wbr>byte[]&gt;</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getClassBytes()" class="member-name-link">getClassBytes</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
@@ -251,16 +250,14 @@ that keeps compiled <code>.class</code> bytes in memory.</div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4">
 <div class="block">Creates a
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/tools/JavaFileObject.html" title="class or interface in javax.tools" class="external-link"><code>JavaFileObject</code></a>
-from the given arguments that will use as the input to <code>javac</code>.</div>
+from the given arguments that will use as the input to
+<code>javac</code>.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>(package private) static <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/net/URI.html" title="class or interface in java.net" class="external-link">URI</a></code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#toURI(java.lang.String)" class="member-name-link">toURI</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;name)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4">
 <div class="block">Translates the given name to an
-<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/net/URI.html" title="class or interface in java.net" class="external-link"><code>URI</code></a>.<br>
-<br>If an error occurs, the default
-&quot;<code>mfm:///org/tquadrat/script/java/java_source</code>&quot;
-will be returned.</div>
+<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/net/URI.html" title="class or interface in java.net" class="external-link"><code>URI</code></a>.</div>
 </div>
 </div>
 </div>
@@ -286,8 +283,8 @@ will be returned.</div>
 <section class="detail" id="EXT">
 <h3>EXT</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/internal/MemoryJavaFileManager.html#line-189">EXT</a></span></div>
-<div class="block">Java source file extension: ".java".</div>
+<div class="member-signature"><span class="modifiers">private static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/internal/MemoryJavaFileManager.html#line-190">EXT</a></span></div>
+<div class="block"><p>Java source file extension: ".java".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -303,10 +300,10 @@ will be returned.</div>
 <section class="detail" id="m_ClassBytes">
 <h3>m_ClassBytes</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Map.html" title="class or interface in java.util" class="external-link">Map</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>,<wbr>byte[]&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/internal/MemoryJavaFileManager.html#line-199">m_ClassBytes</a></span></div>
-<div class="block">The byte code that is stored by this file manager instance. The name of
-the class is the key to the map, the value is the byte code of that
-class.</div>
+<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Map.html" title="class or interface in java.util" class="external-link">Map</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>,<wbr>byte[]&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/internal/MemoryJavaFileManager.html#line-200">m_ClassBytes</a></span></div>
+<div class="block"><p>The byte code that is stored by this file manager
+instance. The name of the class is the key to the map, the value is
+the byte code of that class.</p></div>
 </div>
 </section>
 </li>
@@ -322,8 +319,8 @@ class.</div>
 <section class="detail" id="&lt;init&gt;(javax.tools.JavaFileManager)">
 <h3>MemoryJavaFileManager</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/internal/MemoryJavaFileManager.html#line-209">MemoryJavaFileManager</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/tools/JavaFileManager.html" title="class or interface in javax.tools" class="external-link">JavaFileManager</a>&nbsp;parent)</span></div>
-<div class="block">Creates a new <code>MemoryJavaFileManager</code> instance.</div>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/internal/MemoryJavaFileManager.html#line-210">MemoryJavaFileManager</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/tools/JavaFileManager.html" title="class or interface in javax.tools" class="external-link">JavaFileManager</a>&nbsp;parent)</span></div>
+<div class="block"><p>Creates a new instance of <code>MemoryJavaFileManager</code>.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>parent</code> - The parent file manager.</dd>
@@ -343,7 +340,7 @@ class.</div>
 <section class="detail" id="close()">
 <h3>close</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/internal/MemoryJavaFileManager.html#line-222">close</a></span>()
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/internal/MemoryJavaFileManager.html#line-223">close</a></span>()
                  throws <span class="exceptions"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/io/IOException.html" title="class or interface in java.io" class="external-link">IOException</a></span></div>
 <dl class="notes">
 <dt>Specified by:</dt>
@@ -370,10 +367,10 @@ class.</div>
 <section class="detail" id="flush()">
 <h3>flush</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/internal/MemoryJavaFileManager.html#line-231">flush</a></span>()
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/internal/MemoryJavaFileManager.html#line-232">flush</a></span>()
                  throws <span class="exceptions"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/io/IOException.html" title="class or interface in java.io" class="external-link">IOException</a></span></div>
-<div class="block"><br>
-<br>This implementation does nothing.</div>
+<div class="block">
+<p>This implementation does nothing.</p></div>
 <dl class="notes">
 <dt>Specified by:</dt>
 <dd><code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/io/Flushable.html#flush()" title="class or interface in java.io" class="external-link">flush</a></code>&nbsp;in interface&nbsp;<code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/io/Flushable.html" title="class or interface in java.io" class="external-link">Flushable</a></code></dd>
@@ -397,8 +394,8 @@ class.</div>
 <section class="detail" id="getClassBytes()">
 <h3>getClassBytes</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Map.html" title="class or interface in java.util" class="external-link">Map</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>,<wbr>byte[]&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/internal/MemoryJavaFileManager.html#line-239">getClassBytes</a></span>()</div>
-<div class="block">Returns the classes that are hold in memory.</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Map.html" title="class or interface in java.util" class="external-link">Map</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>,<wbr>byte[]&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/internal/MemoryJavaFileManager.html#line-240">getClassBytes</a></span>()</div>
+<div class="block"><p>Returns the classes that are hold in memory.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>The classes.</dd>
@@ -410,7 +407,7 @@ class.</div>
 <section class="detail" id="getJavaFileForOutput(javax.tools.JavaFileManager.Location,java.lang.String,javax.tools.JavaFileObject.Kind,javax.tools.FileObject)">
 <h3>getJavaFileForOutput</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/tools/JavaFileObject.html" title="class or interface in javax.tools" class="external-link">JavaFileObject</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/internal/MemoryJavaFileManager.html#line-244">getJavaFileForOutput</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/tools/JavaFileManager.Location.html" title="class or interface in javax.tools" class="external-link">JavaFileManager.Location</a>&nbsp;location,
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/tools/JavaFileObject.html" title="class or interface in javax.tools" class="external-link">JavaFileObject</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/internal/MemoryJavaFileManager.html#line-245">getJavaFileForOutput</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/tools/JavaFileManager.Location.html" title="class or interface in javax.tools" class="external-link">JavaFileManager.Location</a>&nbsp;location,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;className,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/tools/JavaFileObject.Kind.html" title="class or interface in javax.tools" class="external-link">JavaFileObject.Kind</a>&nbsp;kind,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/tools/FileObject.html" title="class or interface in javax.tools" class="external-link">FileObject</a>&nbsp;sibling)</span>
@@ -430,11 +427,12 @@ class.</div>
 <section class="detail" id="makeStringSource(java.lang.String,java.lang.String)">
 <h3>makeStringSource</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/tools/JavaFileObject.html" title="class or interface in javax.tools" class="external-link">JavaFileObject</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/internal/MemoryJavaFileManager.html#line-269">makeStringSource</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;name,
+<div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/tools/JavaFileObject.html" title="class or interface in javax.tools" class="external-link">JavaFileObject</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/internal/MemoryJavaFileManager.html#line-271">makeStringSource</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;name,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;code)</span></div>
-<div class="block">Creates a
+<div class="block"><p>Creates a
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.compiler/javax/tools/JavaFileObject.html" title="class or interface in javax.tools" class="external-link"><code>JavaFileObject</code></a>
-from the given arguments that will use as the input to <code>javac</code>.</div>
+from the given arguments that will use as the input to
+<code>javac</code>.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>name</code> - The file name of the source file.</dd>
@@ -449,12 +447,12 @@ from the given arguments that will use as the input to <code>javac</code>.</div>
 <section class="detail" id="toURI(java.lang.String)">
 <h3>toURI</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">static</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/net/URI.html" title="class or interface in java.net" class="external-link">URI</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/internal/MemoryJavaFileManager.html#line-288">toURI</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;name)</span></div>
-<div class="block">Translates the given name to an
-<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/net/URI.html" title="class or interface in java.net" class="external-link"><code>URI</code></a>.<br>
-<br>If an error occurs, the default
+<div class="member-signature"><span class="modifiers">static</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/net/URI.html" title="class or interface in java.net" class="external-link">URI</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.scripting/org/tquadrat/foundation/scripting/internal/MemoryJavaFileManager.html#line-290">toURI</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;name)</span></div>
+<div class="block"><p>Translates the given name to an
+<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/net/URI.html" title="class or interface in java.net" class="external-link"><code>URI</code></a>.</p>
+<p>If an error occurs, the default
 &quot;<code>mfm:///org/tquadrat/script/java/java_source</code>&quot;
-will be returned.</div>
+will be returned.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>name</code> - The name to translate.</dd>

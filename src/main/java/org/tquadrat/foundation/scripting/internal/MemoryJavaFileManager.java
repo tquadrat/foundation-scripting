@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- *  Copyright © 2002-2023 by Thomas Thrien.
+ *  Copyright © 2002-2026 by Thomas Thrien.
  *  All Rights Reserved.
  * ============================================================================
  *  Licensed to the public under the agreements of the GNU Lesser General Public
@@ -45,18 +45,18 @@ import org.apiguardian.api.API;
 import org.tquadrat.foundation.annotation.ClassVersion;
 
 /**
- *  An implementation of
+ *  <p>{@summary An implementation of
  *  {@link JavaFileManager}
- *  that keeps compiled {@code .class} bytes in memory.
+ *  that keeps compiled {@code .class} bytes in memory.}</p>
  *
  *  @author A. Sundararajan
  *  @modified    Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: MemoryJavaFileManager.java 1070 2023-09-29 17:09:34Z tquadrat $
+ *  @version $Id: MemoryJavaFileManager.java 1311 2026-11-29 19:38:15Z tquadrat $
  *  @since 0.0.5
  *
  *  @UMLGraph.link
  */
-@ClassVersion( sourceVersion = "$Id: MemoryJavaFileManager.java 1070 2023-09-29 17:09:34Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: MemoryJavaFileManager.java 1311 2026-11-29 19:38:15Z tquadrat $" )
 @API( status = INTERNAL, since = "0.0.5" )
 public final class MemoryJavaFileManager extends ForwardingJavaFileManager<JavaFileManager>
 {
@@ -64,16 +64,17 @@ public final class MemoryJavaFileManager extends ForwardingJavaFileManager<JavaF
     ====** Inner Classes **====================================================
         \*---------------*/
     /**
-     *  A file object that stores Java byte code into the classBytes map.
+     *  <p>{@summary A file object that stores Java byte code into the
+     *  {@code classBytes} map.}</p>
      *
      *  @author A. Sundararajan
      *  @modified    Thomas Thrien - thomas.thrien@tquadrat.org
-     *  @version $Id: MemoryJavaFileManager.java 1070 2023-09-29 17:09:34Z tquadrat $
+     *  @version $Id: MemoryJavaFileManager.java 1311 2026-11-29 19:38:15Z tquadrat $
      *  @since 0.0.5
      *
      *  @UMLGraph.link
      */
-    @ClassVersion( sourceVersion = "$Id: MemoryJavaFileManager.java 1070 2023-09-29 17:09:34Z tquadrat $" )
+    @ClassVersion( sourceVersion = "$Id: MemoryJavaFileManager.java 1311 2026-11-29 19:38:15Z tquadrat $" )
     @API( status = INTERNAL, since = "0.0.5" )
     private class ClassOutputBuffer extends SimpleJavaFileObject
     {
@@ -81,7 +82,7 @@ public final class MemoryJavaFileManager extends ForwardingJavaFileManager<JavaF
         ====** Attributes **===================================================
             \*------------*/
         /**
-         *  The name of the &quot;file&quot;.
+         *  <p>{@summary The name of the &quot;file&quot;.}</p>
          */
         private final String m_Name;
 
@@ -89,7 +90,7 @@ public final class MemoryJavaFileManager extends ForwardingJavaFileManager<JavaF
         ====** Constructors **=================================================
             \*--------------*/
         /**
-         *  Creates a new object for ClassOutputBuffer.
+         *  <p>{@summary {@constructor}}</p>
          *
          *  @param  name    The &quot;name&quot; of the buffer file.
          */
@@ -133,16 +134,16 @@ public final class MemoryJavaFileManager extends ForwardingJavaFileManager<JavaF
     //  class ClassOutputBuffer
 
     /**
-     *  A file object used to represent Java source coming from a string.
+     *  <p>{@summary A file object used to represent Java source coming from a string.}</p>
      *
      *  @author A. Sundararajan
      *  @modified    Thomas Thrien - thomas.thrien@tquadrat.org
-     *  @version $Id: MemoryJavaFileManager.java 1070 2023-09-29 17:09:34Z tquadrat $
+     *  @version $Id: MemoryJavaFileManager.java 1311 2026-11-29 19:38:15Z tquadrat $
      *  @since 0.0.5
      *
      *  @UMLGraph.link
      */
-    @ClassVersion( sourceVersion = "$Id: MemoryJavaFileManager.java 1070 2023-09-29 17:09:34Z tquadrat $" )
+    @ClassVersion( sourceVersion = "$Id: MemoryJavaFileManager.java 1311 2026-11-29 19:38:15Z tquadrat $" )
     @API( status = INTERNAL, since = "0.0.5" )
     private static class StringInputBuffer extends SimpleJavaFileObject
     {
@@ -150,7 +151,7 @@ public final class MemoryJavaFileManager extends ForwardingJavaFileManager<JavaF
         ====** Attributes **===================================================
             \*------------*/
         /**
-         *  The contents.
+         *  <p>{@summary The contents.}</p>
          */
         private final String m_Code;
 
@@ -158,7 +159,7 @@ public final class MemoryJavaFileManager extends ForwardingJavaFileManager<JavaF
         ====** Constructors **=================================================
             \*--------------*/
         /**
-         *  Creates a new {@code StringInputBuffer} instance.
+         *  <p>{@summary {@constructor}}</p>
          *
          *  @param  name    The name of the &quot;file&quot;.
          *  @param  code    The source code as the contents.
@@ -184,7 +185,7 @@ public final class MemoryJavaFileManager extends ForwardingJavaFileManager<JavaF
     ====** Constants **========================================================
         \*-----------*/
     /**
-     *  Java source file extension: {@value}.
+     *  <p>{@summary Java source file extension: {@value}.}</p>
      */
     private static final String EXT = ".java";
 
@@ -192,9 +193,9 @@ public final class MemoryJavaFileManager extends ForwardingJavaFileManager<JavaF
     ====** Attributes **=======================================================
         \*------------*/
     /**
-     *  The byte code that is stored by this file manager instance. The name of
-     *  the class is the key to the map, the value is the byte code of that
-     *  class.
+     *  <p>{@summary The byte code that is stored by this file manager
+     *  instance.} The name of the class is the key to the map, the value is
+     *  the byte code of that class.</p>
      */
     private Map<String,byte []> m_ClassBytes = new HashMap<>();
 
@@ -202,7 +203,7 @@ public final class MemoryJavaFileManager extends ForwardingJavaFileManager<JavaF
     ====** Constructors **=====================================================
         \*--------------*/
     /**
-     *  Creates a new {@code MemoryJavaFileManager} instance.
+     *  <p>{@summary {@constructor}}</p>
      *
      *  @param  parent  The parent file manager.
      */
@@ -223,8 +224,8 @@ public final class MemoryJavaFileManager extends ForwardingJavaFileManager<JavaF
     public final void close() throws IOException { m_ClassBytes = new HashMap<>(); }
 
     /**
-     *  {@inheritDoc}<br>
-     *  <br>This implementation does nothing.
+     *  {@inheritDoc}
+     *  <p>This implementation does nothing.</p>
      *
      *  @see javax.tools.ForwardingJavaFileManager#flush()
      */
@@ -232,7 +233,7 @@ public final class MemoryJavaFileManager extends ForwardingJavaFileManager<JavaF
     public final void flush() throws IOException { /* Does nothing */ }
 
     /**
-     *  Returns the classes that are hold in memory.
+     *  <p>{@summary Returns the classes that are hold in memory.}</p>
      *
      *  @return The classes.
      */
@@ -258,9 +259,10 @@ public final class MemoryJavaFileManager extends ForwardingJavaFileManager<JavaF
     }   //  getJavaFileForOutput()
 
     /**
-     *  Creates a
+     *  <p>{@summary Creates a
      *  {@link JavaFileObject}
-     *  from the given arguments that will use as the input to {@code javac}.
+     *  from the given arguments that will use as the input to
+     *  {@code javac}.}</p>
      *
      *  @param  name    The file name of the source file.
      *  @param  code    The source code itself.
@@ -276,11 +278,11 @@ public final class MemoryJavaFileManager extends ForwardingJavaFileManager<JavaF
     }   //  makeStringSource()
 
     /**
-     *  Translates the given name to an
-     *  {@link URI}.<br>
-     *  <br>If an error occurs, the default
+     *  <p>{@summary Translates the given name to an
+     *  {@link URI}.}</p>
+     *  <p>If an error occurs, the default
      *  &quot;{@code mfm:///org/tquadrat/script/java/java_source}&quot;
-     *  will be returned.
+     *  will be returned.</p>
      *
      *  @param  name    The name to translate.
      *  @return The newly generated URI.
@@ -305,7 +307,7 @@ public final class MemoryJavaFileManager extends ForwardingJavaFileManager<JavaF
                 }
                 retValue = URI.create( newUri.toString() );
             }
-            catch( final RuntimeException ignored )
+            catch( final RuntimeException _ )
             {
                 retValue = URI.create( "mfm:///org/tquadrat/foundation/scripting/java/java_source" );
             }

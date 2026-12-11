@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- *  Copyright © 2002-2021 by Thomas Thrien.
+ *  Copyright © 2002-2026 by Thomas Thrien.
  *  All Rights Reserved.
  * ============================================================================
  *  Licensed to the public under the agreements of the GNU Lesser General Public
@@ -17,16 +17,14 @@
 
 package org.tquadrat.foundation.scripting.spi;
 
-import static java.util.stream.Collectors.joining;
 import static org.apiguardian.api.API.Status.INTERNAL;
-import static org.tquadrat.foundation.lang.Objects.requireNonNull;
+import static org.tquadrat.foundation.lang.Objects.requireNonNullArgument;
 
 import javax.script.AbstractScriptEngine;
 import javax.script.Bindings;
 import javax.script.ScriptEngineFactory;
 import javax.script.ScriptException;
 import javax.script.SimpleBindings;
-import java.io.BufferedReader;
 import java.io.IOException;
 import java.io.Reader;
 
@@ -34,18 +32,18 @@ import org.apiguardian.api.API;
 import org.tquadrat.foundation.annotation.ClassVersion;
 
 /**
- *  This class is meant as a base class for a concrete implementation of a
- *  script engine. Based on
+ *  <p>{@summary This class is meant as a base class for a concrete
+ *  implementation of a script engine.} Based on
  *  {@link AbstractScriptEngine}
- *  it will provide some additional methods for convenience.
+ *  it will provide some additional methods for convenience.</p>
  *
- *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: ScriptEngineBase.java 1258 2026-06-04 18:33:06Z tquadrat $
+ *  @author Thomas Thrien - thomas.thrien@tquadrat.org
+ *  @version $Id: ScriptEngineBase.java 1311 2026-11-29 19:38:15Z tquadrat $
  *  @since 0.0.5
  *
  *  @UMLGraph.link
  */
-@ClassVersion( sourceVersion = "$Id: ScriptEngineBase.java 1258 2026-06-04 18:33:06Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: ScriptEngineBase.java 1311 2026-11-29 19:38:15Z tquadrat $" )
 @API( status = INTERNAL, since = "0.0.5" )
 public abstract class ScriptEngineBase extends AbstractScriptEngine
 {
@@ -53,8 +51,8 @@ public abstract class ScriptEngineBase extends AbstractScriptEngine
     ====** Constants **========================================================
         \*-----------*/
     /**
-     *  The name for the variable that holds the command line arguments:
-     *  {@value}.
+     *  <p>{@summary The name for the variable that holds the command line
+     *  arguments: {@value}.}</p>
      */
     public static final String ARGUMENTS = "arguments";
 
@@ -62,7 +60,7 @@ public abstract class ScriptEngineBase extends AbstractScriptEngine
     ====** Attributes **=======================================================
         \*------------*/
     /**
-     *  The factory that created this engine; may be {@null}
+     *  <p>{@summary The factory that created this engine; may be {@null}.}</p>
      */
     private volatile ScriptEngineFactory m_EngineFactory;
 
@@ -70,12 +68,12 @@ public abstract class ScriptEngineBase extends AbstractScriptEngine
     ====** Constructors **=====================================================
         \*--------------*/
     /**
-     *  Creates a new {@code ScriptEngineBase} instance.
+     *  <p>{@summary {@constructor}}</p>
      */
     protected ScriptEngineBase() { this( null ); }
 
     /**
-     *  Creates a new {@code ScriptEngineBase} instance.
+     *  <p>{@summary {@constructor}}</p>
      *
      *  @param  factory The reference to the engine factory; may be
      *      {@null}.
@@ -105,9 +103,9 @@ public abstract class ScriptEngineBase extends AbstractScriptEngine
     public synchronized ScriptEngineFactory getFactory() { return m_EngineFactory; }
 
     /**
-     *  Reads the complete contents from a
+     *  <p>{@summary Reads the complete contents from a
      *  {@link Reader}
-     *  into a String.
+     *  into a String.}</p>
      *
      *  @param  reader  The reader
      *  @return The resulting String.
@@ -116,10 +114,9 @@ public abstract class ScriptEngineBase extends AbstractScriptEngine
     protected static final String readToString( final Reader reader ) throws ScriptException
     {
         final String retValue;
-        try( final var currentReader = new BufferedReader( requireNonNull( reader, "reader" ) ) )
+        try
         {
-            retValue = currentReader.lines()
-                .collect( joining( "\n" ) );
+            retValue = requireNonNullArgument( reader, "reader" ).readAllAsString();
         }
         catch( final IOException e )
         {
@@ -131,7 +128,7 @@ public abstract class ScriptEngineBase extends AbstractScriptEngine
     }   //  readToString()
 
     /**
-     *  Sets a new script factory.
+     *  <p>{@summary Sets a new script factory.}</p>
      *
      *  @param  factory The new factory; can be {@null}.
      */
