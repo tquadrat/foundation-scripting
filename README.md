@@ -4,7 +4,7 @@
 
 - [Javadoc Reference](https://htmlpreview.github.io/?https://github.com/tquadrat/foundation-scripting/blob/master/javadoc/index.html)
 
-The current version for this component is 0.25.16.
+The current version for this component is 0.25.17.
 
 ---  
-Last updated: 2026-12-17T10:22:27.082704236+01:00[Europe/Berlin]
+Last updated: 2026-12-20T13:53:25.03102215+01:00[Europe/Berlin]
